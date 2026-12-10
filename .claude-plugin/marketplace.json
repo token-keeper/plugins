@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "cache-necromancer",
-      "description": "Claude Code 1시간 프롬프트 캐시 만료 직전 자동 갱신 — 비용 ×20 폭발 방지 · 프롬프트 위 캐시 남은 시간 카운트다운(mods)",
+      "description": "Claude Code 1시간 프롬프트 캐시 만료 직전 자동 갱신 — 비용 ×20 폭발 방지 · 입력창 아래 맨 밑 띠에 캐시 남은 시간 카운트다운, 남은 시간 3색 배경(mods)",
       "source": "./plugins/cache-necromancer",
       "category": "productivity",
       "tags": [
