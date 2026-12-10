@@ -13,3 +13,6 @@
 [submodule "plugins/annoying-point"]
 	path = plugins/annoying-point
 	url = https://github.com/token-keeper/annoying-point.git
+[submodule "plugins/your-turn"]
+	path = plugins/your-turn
+	url = https://github.com/token-keeper/your-turn.git
