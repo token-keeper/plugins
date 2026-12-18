@@ -72,7 +72,7 @@
     },
     {
       "name": "your-turn",
-      "description": "입력창 아래에 지금 누구 차례인지(기다림 · 결정 · 확인) 칩 + 설명 한 줄 표시(mods) — your-turn 명령으로 갱신",
+      "description": "입력창 아래에 지금 누구 차례인지(기다림 · 결정 · 확인) 칩 + 설명 한 줄 + 시작 시각 표시(mods) — your-turn 명령으로 갱신, 사람이 메시지를 보내면 자동으로 지움",
       "source": "./plugins/your-turn",
       "category": "productivity",
       "tags": [
