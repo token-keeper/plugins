@@ -81,6 +81,22 @@
         "productivity",
         "korean"
       ]
+    },
+    {
+      "name": "tts-mode",
+      "description": "답변이 끝나고 3분 안에 답하지 않으면 요약해서 소리로 읽어 줌(mods, macOS · ElevenLabs 키 필요) — 여러 세션이 한 줄로 서서 차례로 말함. 비공개 레포라 권한 있는 계정만 설치 가능",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/token-keeper/tts-mode.git"
+      },
+      "category": "productivity",
+      "tags": [
+        "mods",
+        "tts",
+        "voice",
+        "productivity",
+        "korean"
+      ]
     }
   ]
 }
