@@ -128,7 +128,7 @@
 | [hook-raider](https://github.com/token-keeper/hook-raider) | Claude Code 의 모든 hook 이벤트(30종)를 캡처해 로컬 웹 UI 에서 대화 turn 단위로 실시간 관찰 — hook 학습·디버깅 도구 |
 | [what-did-i-say](https://github.com/token-keeper/what-did-i-say) | 답변이 끝나면 프롬프트 위 띠에 방금 요청한 프롬프트+시각 표시(mods), `/wdis N` 으로 최근 요청 이력 조회 |
 | [annoying-point](https://github.com/token-keeper/annoying-point) | AI 개발 중 짜증·좋은점을 `/add` 한 줄로 캡처(메인 세션 턴 0·토큰 0), 백그라운드 세션 포크로 상황 요약 자동 첨부, `/annoying-point:review` 로 모아 하네스·스킬 수정 — Claude Code·Codex·Cursor 공용 |
-| [your-turn](https://github.com/token-keeper/your-turn) | 입력창 아래에 지금 누구 차례인지(기다림 · 결정 · 확인) 칩 + 설명 한 줄 + 시작 시각을 항상 표시(mods) — `your-turn 결정 "…"` · `your-turn clear` 로 갱신, 적힌 칩이 없으면 지금 상태에 맞는 기본 칩 |
+| [your-turn](https://github.com/token-keeper/your-turn) | 입력창 아래에 지금 누구 차례인지(기다림 · 결정 · 확인) 칩 + 설명 한 줄 + 시작 시각을 항상 표시(mods) — `your-turn 결정 "…"` · `your-turn clear` 로 갱신, 적힌 칩이 없으면 지금 상태에 맞는 기본 칩(백그라운드 작업이 남아 있으면 기다림) |
 | [tts-mode](https://github.com/token-keeper/tts-mode) (비공개) | 답변이 끝나고 3분 안에 답하지 않으면 요약해서 소리로 읽어 줌(mods, macOS · ElevenLabs 키 필요) — `/tts on` 으로 켠 세션만, 여러 세션이 한 줄로 서서 차례로 말함. 권한 있는 계정만 설치 가능 |
 
 > 플러그인은 계속 추가됩니다.
